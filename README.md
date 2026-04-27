@@ -1,1 +1,1 @@
-# react-shopping-card
+# React Shopping Cart
